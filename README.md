@@ -12,6 +12,13 @@
     <img src="https://img.shields.io/badge/JACOBPEVANS.COM-4FB3A9?style=for-the-badge" alt="jacobpevans.com" width="400" height="73" /></a>
 </p>
 
+<p align="center">
+  <a href="https://jacobpevans.github.io/repo-graph/" target="_blank" rel="noopener noreferrer">
+    <img src="https://jacobpevans.github.io/repo-graph/preview.png" alt="Graph of my public repositories, colored by organization, with lines from each repository to the ones it depends on" width="800" /></a>
+</p>
+
+*How my public repositories depend on each other. Click the graph to explore.*
+
 ---
 
 <p align="center">
