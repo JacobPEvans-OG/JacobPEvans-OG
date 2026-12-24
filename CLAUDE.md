@@ -1,7 +1,6 @@
 # Profile repository guide
 
-This is the GitHub profile repository for
-[@JacobPEvans-OG](https://github.com/JacobPEvans-OG). GitHub shows `README.md`
+This is the GitHub profile repository of the personal account. GitHub shows `README.md`
 at the top of that profile because the repository has the same name as the account.
 
 ## Repository structure
