@@ -96,12 +96,14 @@ A goal goes in, and a tested, reviewed, traceable change comes out. The speed co
 flowchart LR
   goal(["Goal<br>human"]) --> plan(["Plan<br>AI"]) --> code(["Code<br>AI in a sandbox"])
   code --> checks{"Tests<br>gate"} --> review(["Review<br>second AI"]) --> ship(["Ship<br>automation"])
-  ship -. telemetry .-> rules(["Key decisions<br>human"]) -.-> goal
+  ship -.-> rules(["Key decisions<br>human"]) -.-> goal
+  rules ~~~ pad[" "]
 
   classDef coral fill:transparent,stroke:#E06B4A,stroke-width:2px
   classDef green fill:transparent,stroke:#4FB3A9,stroke-width:2px
   class goal,plan,code,checks,review,rules coral
   class ship green
+  style pad fill:none,stroke:none
   linkStyle 0,1,2,3,4 stroke:#4FB3A9,stroke-width:2px
   linkStyle 5,6 stroke:#E06B4A,stroke-width:2px,stroke-dasharray:4 3
 ```
