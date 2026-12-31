@@ -14,6 +14,8 @@ at the top of that profile because the repository has the same name as the accou
 ## Editing the profile
 
 - Change `README.md` through a pull request. The CI gate requires the `### About Me` section.
+- The tiles and buttons come from the `tiles` folder of
+  [JacobPEvans/JacobPEvans.github.io](https://github.com/JacobPEvans/JacobPEvans.github.io/tree/main/tiles).
 - The map image comes from [JacobPEvans/repo-graph](https://github.com/JacobPEvans/repo-graph), which redraws it daily.
 - The organization page is a separate file: `profile/README.md` in
   [JacobPEvans/.github](https://github.com/JacobPEvans/.github).

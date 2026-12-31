@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=2200&pause=900&color=4FB3A9&center=true&vCenter=true&repeat=true&width=800&height=80&lines=AI+Automation+Engineer;Agentic+Workflow+Builder;Observability+%2B+SIEM+Architect;AI+Governance+as+Code;Claude+Whisperer;Model+Wrangler;Toil+Terminator;Nix+Evangelist;Reef+Keeper" alt="Rotating taglines: AI Automation Engineer, Agentic Workflow Builder, Observability and SIEM Architect, AI Governance as Code, Claude Whisperer, Model Wrangler, Toil Terminator, Nix Evangelist, Reef Keeper" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=2200&pause=900&color=4FB3A9&center=true&vCenter=true&repeat=true&width=800&height=80&lines=AI+Automation+Engineer;Agentic+Workflow+Builder;Observability+%2B+SIEM+Architect;AI+Governance+as+Code;Claude+Whisperer;Model+Wrangler;Toil+Terminator;Nix+Evangelist;Home+Lab+Addict;Recovering+CS+Major;Reef+Keeper" alt="Rotating taglines: AI Automation Engineer, Agentic Workflow Builder, Observability and SIEM Architect, AI Governance as Code, Claude Whisperer, Model Wrangler, Toil Terminator, Nix Evangelist, Home Lab Addict, Recovering CS Major, Reef Keeper" />
 </div>
 
 <div align="center">
@@ -10,54 +10,84 @@ I build software factories: AI agents do the work, and guardrails, evals, and te
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/JacobPaulEvans/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" height="36" /></a>
-  <a href="https://docs.jacobpevans.com"><img src="https://img.shields.io/badge/Architecture_Docs-2F7E78?style=for-the-badge" alt="Architecture documentation" height="36" /></a>
-  <a href="https://jacobpevans.github.io/repo-graph/"><img src="https://img.shields.io/badge/Repository_Map-C25638?style=for-the-badge" alt="Repository map" height="36" /></a>
-</p>
-
-<p align="center">
   <a href="https://jacobpevans.github.io/repo-graph/">
-    <img src="https://jacobpevans.github.io/repo-graph/preview.png" alt="Map of my public repositories, grouped by area, with lines from each group to the ones that depend on it" width="900" /></a>
+    <img src="https://jacobpevans.github.io/repo-graph/preview.png" alt="Sample of the map of my public repositories and the lines between them. Opens the full interactive map." width="900" /></a>
 </p>
 
 <div align="center">
 
-*My public repositories and how they depend on each other. Click to explore.*
+*My public repositories and how they depend on each other.*
 
 </div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/JacobPaulEvans/"><img src="https://jacobpevans.github.io/tiles/buttons/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://docs.jacobpevans.com"><img src="https://jacobpevans.github.io/tiles/buttons/docs.svg" height="40" alt="Documentation" /></a>
+  <a href="https://jacobpevans.github.io/repo-graph/"><img src="https://jacobpevans.github.io/tiles/buttons/repo-graph.svg" height="40" alt="Repository Map" /></a>
+</p>
 
 ---
 
 ### What I Do
 
-- 🤖 **Agentic AI engineering:** multi-agent orchestration, sub-agents, agent skills, hooks, and Model Context Protocol (MCP) servers across **Claude Code, Codex, and Antigravity (agy)**
-- 🛡️ **AI governance and guardrails:** permission policies as code, sandboxed agents, human-in-the-loop approvals, independent AI review, and short-lived credentials
-- 📈 **AI observability:** OpenTelemetry (OTel) traces, transcripts, token usage, and cost from AI coding tools, sent through Cribl to Splunk
-- 🔎 **SIEM and security data:** Splunk and Cribl architecture, detection engineering, and pipelines that cut ingest volume by 30-50% while improving security posture
-- 🧠 **LLM platforms:** model routing, evals, benchmarks, prompt and context engineering, retrieval-augmented generation (RAG), and self-hosted inference on vLLM and MLX
-- 🏗️ **Platform engineering:** OpenTofu/Terraform, Ansible, Nix, and GitHub Actions, with everything rebuilt from code
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt="" /><strong><a href="https://docs.jacobpevans.com/ai-development/overview">Agentic AI</a></strong><br />Agents, skills, hooks, and MCP servers</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt="" /><strong>AI Policy</strong><br />Permissions as code, sandboxes, approvals</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt="" /><strong><a href="https://docs.jacobpevans.com/observability/overview">AI Telemetry</a></strong><br />If an AI touched code, there's a trace</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/siem.svg" width="40" height="48" alt="" /><strong>SIEM and Data</strong><br />Pipelines that cut ingest by 30-50%</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt="" /><strong>LLM Platforms</strong><br />Routing, evals, RAG, local inference</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/opentofu.svg" width="40" height="48" alt="" /><strong><a href="https://docs.jacobpevans.com/infrastructure/overview">Platform as Code</a></strong><br />Everything rebuilt from code</td>
+  </tr>
+</table>
 
 ### Selected Work
 
-| Project | What it shows |
-| --- | --- |
-| [Claude Code plugins](https://github.com/JacobPEvans-ai/claude-code-plugins) and [agent skills](https://github.com/jpe-ai-agents/agent-skills) | Reusable agent workflows for pull requests, delegation, and operations |
-| [AI CLI permissions](https://github.com/JacobPEvans-ai/ai-cli-permissions) | AI governance: one validated permission policy, rendered for each AI coding tool |
-| [Agent sandbox](https://github.com/jpe-nix/nix-agent-sandbox) | Controlled isolation for autonomous coding agents |
-| [AI pull request review](https://github.com/JacobPEvans/.github-ai) | Reusable GitHub Actions workflows for AI code review and agent automation |
-| [LLM prompt evals](https://github.com/JacobPEvans-ai/llm-prompt-evals) and [MLX benchmarks](https://github.com/JacobPEvans-ai/mlx-benchmarks) | Repeatable tests for prompts and models |
-| [Claude Code telemetry](https://github.com/vct-cribl/cc-edge-claude-code-otel) and [Codex telemetry](https://github.com/jpe-cribl/cc-edge-codex-io) | Cribl packs that make AI coding agents observable |
-| [Nix AI toolkit](https://github.com/jpe-nix/nix-ai) | Claude, Gemini, Copilot, and 15+ MCP servers from one flake |
-| [Bedrock AI assistant](https://github.com/JacobPEvans/tofu-aws-bedrock) | A serverless generative AI API on AWS, deployed with OpenTofu |
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/skills.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans-ai/claude-code-plugins">Claude Code Plugins</a></strong><br />Agent workflows for pull requests</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/jpe-ai-agents/agent-skills">Agent Skills</a></strong><br />Reusable delegation and operations</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans-ai/ai-cli-permissions">AI CLI Policy</a></strong><br />One policy for each AI coding tool</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/workstation.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/jpe-nix/nix-agent-sandbox">Agent Sandbox</a></strong><br />Isolation for autonomous agents</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/review.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans/.github-ai">AI Code Review</a></strong><br />Reusable GitHub Actions workflows</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/context.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans-ai/llm-prompt-evals">Prompt Evals</a></strong><br />Repeatable tests for prompts</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans-ai/mlx-benchmarks">MLX Tests</a></strong><br />Repeatable benchmarks for models</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/vct-cribl/cc-edge-claude-code-otel">Claude Telemetry</a></strong><br />A Cribl pack for Claude Code</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/pipeline.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/jpe-cribl/cc-edge-codex-io">Codex Telemetry</a></strong><br />A Cribl pack for Codex</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/nix.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/jpe-nix/nix-ai">Nix AI Toolkit</a></strong><br />Claude Code, Codex, Antigravity, Copilot</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cloud.svg" width="40" height="48" alt="" /><strong><a href="https://github.com/JacobPEvans/tofu-aws-bedrock">Bedrock Assistant</a></strong><br />A serverless generative AI API on AWS</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/nix.svg" width="40" height="48" alt="" /><strong><a href="https://docs.jacobpevans.com/nix/overview">Nix for All of It</a></strong><br />Run nix build and walk away</td>
+  </tr>
+</table>
 
 ### The Software Factory
 
 "Software factory" can sound like a code mill: more output, less care. I mean it the way a good manufacturer does.
 
-- **Standard parts:** shared workflows, modules, skills, and prompts, versioned and reused instead of rewritten
-- **A check at every station:** permissions, tests, evals, policy, and AI review by a different model than the one that wrote the code
-- **Full traceability:** agent sessions leave telemetry, so I can see what they did and what it cost
-- **People in charge:** humans decide what gets built, set the rules, and keep the big calls, such as major releases
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/skills.svg" width="40" height="48" alt="" /><strong>Standard Parts</strong><br />Versioned and reused, not rewritten</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/review.svg" width="40" height="48" alt="" /><strong>Check Every Station</strong><br />Tests, policy, and a second AI model</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt="" /><strong>Full Tracing</strong><br />I can see what agents did and what it cost</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/goal.svg" width="40" height="48" alt="" /><strong>People in Charge</strong><br />Humans decide what gets built</td>
+  </tr>
+</table>
 
 A goal goes in, and a tested, reviewed, traceable change comes out. The speed comes from the checks, not from skipping them.
 
@@ -110,37 +140,55 @@ flowchart LR
 
 My home lab has what a small business would expect from its IT department, all self-hosted and managed as code:
 
-| Function | What runs |
-| --- | --- |
-| **Security** | Single sign-on, secrets management with short-lived credentials, SIEM, and alerting |
-| **Operations** | Virtualization cluster, monitoring, dashboards, incident tickets, and backups |
-| **Engineering** | CI/CD runners, infrastructure pipelines, automated releases, and policy checks |
-| **AI** | Model serving, an LLM router, agent sandboxes, evals, and cost tracking |
-| **Business apps** | Customer relationship management (CRM), project tracking, asset inventory, and documentation |
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt="" /><strong>Security</strong><br />Single sign-on, SIEM, and alerting</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/proxmox.svg" width="40" height="48" alt="" /><strong>IT Ops</strong><br />Monitoring, tickets, and backups</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cicd.svg" width="40" height="48" alt="" /><strong>Delivery</strong><br />CI/CD runners and automated releases</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt="" /><strong>AI</strong><br />LLM router, evals, and cost tracking</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/business.svg" width="40" height="48" alt="" /><strong>Back Office</strong><br />CRM, projects, and asset inventory</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/productivity.svg" width="40" height="48" alt="" /><strong>Docs</strong><br />Dashboards and documentation</td>
+  </tr>
+</table>
 
 It is where I prove a pattern under real use before I recommend it to a client.
 
 ### Toolbox
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-CC785C?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-1F2937?style=for-the-badge" alt="Codex" />
-  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/MCP-2F7E78?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/vLLM-1F2937?style=for-the-badge" alt="vLLM" />
-  <img src="https://img.shields.io/badge/MLX-1F2937?style=for-the-badge&logo=apple&logoColor=white" alt="MLX" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-4B5563?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Splunk-1F2937?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
-  <img src="https://img.shields.io/badge/Cribl-0891B2?style=for-the-badge" alt="Cribl" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nix,terraform,ansible,docker,kubernetes,githubactions,aws,gcp,azure,cloudflare,linux,py,bash,go,ts&perline=15" alt="Nix, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, AWS, GCP, Azure, Cloudflare, Linux, Python, Bash, Go, TypeScript" />
-</p>
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt="" /><strong>AI Agents</strong><br />Claude Code, Codex, Antigravity, MCP</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt="" /><strong>Model Serving</strong><br />vLLM, MLX</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/siem.svg" width="40" height="48" alt="" /><strong>Security Data</strong><br />Splunk, Cribl, OpenTelemetry</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/opentofu.svg" width="40" height="48" alt="" /><strong>Infra as Code</strong><br />Nix, Terraform, Ansible</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cloud.svg" width="40" height="48" alt="" /><strong>Cloud</strong><br />AWS, Azure, Google Cloud, Cloudflare</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/code.svg" width="40" height="48" alt="" /><strong>Code</strong><br />Python, Bash, Go, TypeScript</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/proxmox.svg" width="40" height="48" alt="" /><strong>Platforms</strong><br />Linux, Docker, Kubernetes</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cicd.svg" width="40" height="48" alt="" /><strong>CI/CD</strong><br />GitHub Actions</td>
+  </tr>
+</table>
 
 ### About Me
 
 By day I design SIEM platforms and data pipelines for security teams. By night I automate myself out of a job.
 
-- 🐠 **Reef:** a 75-gallon saltwater tank whose fish have better SLOs than most production systems
-- 🤿 **Away from the keyboard:** scuba diving (San Pedro, Belize is my happy place), snowboarding, hiking, and running
+<table>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/reef.svg" width="40" height="48" alt="" /><strong>Reef Keeping</strong><br />75 gallons, better SLOs than production</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/diving.svg" width="40" height="48" alt="" /><strong>Scuba Diving</strong><br />San Pedro, Belize is my happy place</td>
+  </tr>
+  <tr>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/snowboard.svg" width="40" height="48" alt="" /><strong>Snow</strong><br />On a board in Michigan and Colorado</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/hiking.svg" width="40" height="48" alt="" /><strong>On Foot</strong><br />Hiking and running</td>
+  </tr>
+</table>

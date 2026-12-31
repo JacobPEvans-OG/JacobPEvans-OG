@@ -15,14 +15,20 @@ config:
   # - Centered badge rows (<p align="center">)
   # - Dark/light mode images (<picture><source>)
   # - Typing animation banners (<div>, <img>)
+  # - Cards: a table with a tile, a bold title, and one line of text
   MD033:
     allowed_elements:
       - a
+      - br
       - div
       - img
       - p
       - picture
       - source
+      - strong
+      - table
+      - td
+      - tr
 
   # First line is a <div> for the centered typing banner, not a heading
   MD041: false
