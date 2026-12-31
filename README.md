@@ -53,8 +53,8 @@ I build software factories: AI agents do the work, and guardrails, evals, and te
     <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-ai-agents/agent-skills">Agent skills</a></strong><br>Reusable delegation and operations</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/ai-cli-permissions">AI CLI policy</a></strong><br>One policy for each AI coding tool</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/workstation.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-nix/nix-agent-sandbox">Agent sandbox</a></strong><br>Isolation for autonomous agents</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/ai-cli-permissions">AI CLI policy</a></strong><br>One policy, rendered for every AI tool</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/workstation.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-nix/nix-agent-sandbox">Agent sandbox</a></strong><br>Isolation for autonomous coding agents</td>
   </tr>
   <tr>
     <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/review.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans/.github-ai">AI code review</a></strong><br>Reusable GitHub Actions workflows</td>
@@ -97,7 +97,7 @@ flowchart LR
   goal(["Goal<br>human"]) --> plan(["Plan<br>AI"]) --> code(["Code<br>AI in a sandbox"])
   code --> checks{"Tests<br>gate"} --> review(["Review<br>second AI"]) --> ship(["Ship<br>automation"])
   ship -.-> rules(["Key decisions<br>human"]) -.-> goal
-  rules ~~~ pad[" "]
+  rules ~~~ pad["#8195;#8195;#8195;"]
 
   classDef coral fill:transparent,stroke:#E06B4A,stroke-width:2px
   classDef green fill:transparent,stroke:#4FB3A9,stroke-width:2px
@@ -144,7 +144,7 @@ It is where I prove a pattern under real use before I recommend it to a client.
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong>AI agents</strong><br>Claude Code, Codex, Antigravity, MCP</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong>AI tools</strong><br>Claude Code, Codex, Antigravity, MCP</td>
     <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/proxmox.svg" width="40" height="48" alt=""><strong>Platforms</strong><br>Linux, Docker, Kubernetes, vLLM, MLX</td>
   </tr>
   <tr>
@@ -163,7 +163,7 @@ By day I design SIEM platforms and data pipelines for security teams. By night I
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/reef.svg" width="40" height="48" alt=""><strong>Reef keeping</strong><br>75 gallons, better SLOs than production</td>
+    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/reef.svg" width="40" height="48" alt=""><strong>Reef keeping</strong><br>75 gallons, better SLOs than most prod</td>
     <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/diving.svg" width="40" height="48" alt=""><strong>Scuba diving</strong><br>San Pedro, Belize is my happy place</td>
   </tr>
   <tr>
