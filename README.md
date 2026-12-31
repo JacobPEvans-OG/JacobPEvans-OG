@@ -32,16 +32,16 @@ I build software factories: AI agents do the work, and guardrails, evals, and te
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong><a href="https://docs.jacobpevans.com/ai-development/overview">Agentic AI</a></strong><br>Agents, skills, hooks, and MCP servers</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt=""><strong>AI govern&shy;ance</strong><br>Permissions as code, sandboxes, approvals</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/ai-development/overview"><img align="left" src="https://jacobpevans.github.io/tiles/people/agents.svg" alt=""><strong>Agentic AI</strong></a><br>Agents, skills, hooks, and MCP servers</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/autonomous-agents/harness-trust-tiers"><img align="left" src="https://jacobpevans.github.io/tiles/people/security.svg" alt=""><strong>AI govern&shy;ance</strong></a><br>Permissions as code, sandboxes, approvals</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt=""><strong><a href="https://docs.jacobpevans.com/observability/overview">AI telemetry</a></strong><br>If an AI touched code, there's a trace</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/siem.svg" width="40" height="48" alt=""><strong>SIEM and data</strong><br>Detection engineering, ingest cut by 30-50%</td>
+    <td><a href="https://docs.jacobpevans.com/observability/overview"><img align="left" src="https://jacobpevans.github.io/tiles/people/observability.svg" alt=""><strong>AI telemetry</strong></a><br>If an AI touched code, there's a trace</td>
+    <td><a href="https://docs.jacobpevans.com/architecture/data-pipelines"><img align="left" src="https://jacobpevans.github.io/tiles/people/siem.svg" alt=""><strong>SIEM and data</strong></a><br>Detection engineering, ingest cut by 30-50%</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt=""><strong>LLM platforms</strong><br>Routing, evals, RAG, local inference</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/opentofu.svg" width="40" height="48" alt=""><strong><a href="https://docs.jacobpevans.com/infrastructure/overview">Platform as code</a></strong><br>Everything rebuilt from code</td>
+    <td><a href="https://docs.jacobpevans.com/local-llm/overview"><img align="left" src="https://jacobpevans.github.io/tiles/people/llm.svg" alt=""><strong>LLM platforms</strong></a><br>Routing, evals, RAG, local inference</td>
+    <td><a href="https://docs.jacobpevans.com/infrastructure/overview"><img align="left" src="https://jacobpevans.github.io/tiles/people/opentofu.svg" alt=""><strong>Platform as code</strong></a><br>Everything rebuilt from code</td>
   </tr>
 </table>
 
@@ -49,28 +49,28 @@ I build software factories: AI agents do the work, and guardrails, evals, and te
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/skills.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/claude-code-plugins">Claude Code plugins</a></strong><br>Agent workflows for pull requests</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-ai-agents/agent-skills">Agent skills</a></strong><br>Reusable delegation and operations</td>
+    <td width="2000"><a href="https://github.com/JacobPEvans-ai/claude-code-plugins"><img align="left" src="https://jacobpevans.github.io/tiles/ai/skills.svg" alt=""><strong>Claude Code plugins</strong></a><br>Agent workflows for pull requests</td>
+    <td width="2000"><a href="https://github.com/jpe-ai-agents/agent-skills"><img align="left" src="https://jacobpevans.github.io/tiles/ai/agents.svg" alt=""><strong>Agent skills</strong></a><br>Reusable delegation and operations</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/ai-cli-permissions">AI CLI policy</a></strong><br>One policy, rendered for every AI tool</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/workstation.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-nix/nix-agent-sandbox">Agent sandbox</a></strong><br>Isolation for autonomous coding agents</td>
+    <td><a href="https://github.com/JacobPEvans-ai/ai-cli-permissions"><img align="left" src="https://jacobpevans.github.io/tiles/ai/security.svg" alt=""><strong>AI CLI policy</strong></a><br>One policy, rendered for every AI tool</td>
+    <td><a href="https://github.com/jpe-nix/nix-agent-sandbox"><img align="left" src="https://jacobpevans.github.io/tiles/ai/workstation.svg" alt=""><strong>Agent sandbox</strong></a><br>Isolation for autonomous coding agents</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/review.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans/.github-ai">AI code review</a></strong><br>Reusable GitHub Actions workflows</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/context.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/llm-prompt-evals">Prompt evals</a></strong><br>Repeatable tests for prompts</td>
+    <td><a href="https://github.com/JacobPEvans/.github-ai"><img align="left" src="https://jacobpevans.github.io/tiles/ai/review.svg" alt=""><strong>AI code review</strong></a><br>Reusable GitHub Actions workflows</td>
+    <td><a href="https://github.com/JacobPEvans-ai/llm-prompt-evals"><img align="left" src="https://jacobpevans.github.io/tiles/ai/context.svg" alt=""><strong>Prompt evals</strong></a><br>Repeatable tests for prompts</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans-ai/mlx-benchmarks">MLX tests</a></strong><br>Repeatable benchmarks for models</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt=""><strong><a href="https://github.com/vct-cribl/cc-edge-claude-code-otel">Claude telemetry</a></strong><br>A Cribl pack for Claude Code</td>
+    <td><a href="https://github.com/JacobPEvans-ai/mlx-benchmarks"><img align="left" src="https://jacobpevans.github.io/tiles/ai/llm.svg" alt=""><strong>MLX tests</strong></a><br>Repeatable benchmarks for models</td>
+    <td><a href="https://github.com/vct-cribl/cc-edge-claude-code-otel"><img align="left" src="https://jacobpevans.github.io/tiles/ai/observability.svg" alt=""><strong>Claude telemetry</strong></a><br>A Cribl pack for Claude Code</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/pipeline.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-cribl/cc-edge-codex-io">Codex telemetry</a></strong><br>A Cribl pack for Codex</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/nix.svg" width="40" height="48" alt=""><strong><a href="https://github.com/jpe-nix/nix-ai">Nix AI toolkit</a></strong><br>Claude Code, Codex, Antigravity, Copilot</td>
+    <td><a href="https://github.com/jpe-cribl/cc-edge-codex-io"><img align="left" src="https://jacobpevans.github.io/tiles/ai/pipeline.svg" alt=""><strong>Codex telemetry</strong></a><br>A Cribl pack for Codex</td>
+    <td><a href="https://github.com/jpe-nix/nix-ai"><img align="left" src="https://jacobpevans.github.io/tiles/ai/nix.svg" alt=""><strong>Nix AI toolkit</strong></a><br>Claude Code, Codex, Antigravity, Copilot</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cloud.svg" width="40" height="48" alt=""><strong><a href="https://github.com/JacobPEvans/tofu-aws-bedrock">Bedrock assistant</a></strong><br>A serverless generative AI API on AWS</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/nix.svg" width="40" height="48" alt=""><strong><a href="https://docs.jacobpevans.com/nix/overview">Nix for all of it</a></strong><br>Run nix build and walk away</td>
+    <td><a href="https://github.com/JacobPEvans/tofu-aws-bedrock"><img align="left" src="https://jacobpevans.github.io/tiles/ai/cloud.svg" alt=""><strong>Bedrock assistant</strong></a><br>A serverless generative AI API on AWS</td>
+    <td><a href="https://docs.jacobpevans.com/nix/overview"><img align="left" src="https://jacobpevans.github.io/tiles/ai/nix.svg" alt=""><strong>Nix for all of it</strong></a><br>Run nix build and walk away</td>
   </tr>
 </table>
 
@@ -80,37 +80,22 @@ I build software factories: AI agents do the work, and guardrails, evals, and te
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/skills.svg" width="40" height="48" alt=""><strong>Standard parts</strong><br>Versioned and reused, not rewritten</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/review.svg" width="40" height="48" alt=""><strong>Check every station</strong><br>Tests, policy, and a second AI model</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/repositories"><img align="left" src="https://jacobpevans.github.io/tiles/ai/skills.svg" alt=""><strong>Standard parts</strong></a><br>Versioned and reused, not rewritten</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/ai-development/multi-model-review"><img align="left" src="https://jacobpevans.github.io/tiles/ai/review.svg" alt=""><strong>Check every station</strong></a><br>Tests, policy, and a second AI model</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/observability.svg" width="40" height="48" alt=""><strong>Full tracing</strong><br>I can see what agents did and what it cost</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/goal.svg" width="40" height="48" alt=""><strong>People in charge</strong><br>Humans decide what gets built</td>
+    <td><a href="https://docs.jacobpevans.com/observability/llm-observability"><img align="left" src="https://jacobpevans.github.io/tiles/ai/observability.svg" alt=""><strong>Full tracing</strong></a><br>I can see what agents did and what it cost</td>
+    <td><a href="https://docs.jacobpevans.com/architecture/ai-pipeline"><img align="left" src="https://jacobpevans.github.io/tiles/ai/goal.svg" alt=""><strong>People in charge</strong></a><br>Humans decide what gets built</td>
   </tr>
 </table>
 
 A goal goes in, and a tested, reviewed, traceable change comes out. The speed comes from the checks, not from skipping them.
 
-```mermaid
-%%{init: {'look':'handDrawn'}}%%
-flowchart LR
-  goal(["Goal<br>human"]) --> plan(["Plan<br>AI"]) --> code(["Code<br>AI in a sandbox"])
-  code --> checks{"Tests<br>gate"} --> review(["Review<br>second AI"]) --> ship(["Ship<br>automation"])
-  ship -.-> rules(["Key decisions<br>human"]) -.-> goal
-  rules ~~~~~ pad[" "]
-
-  classDef coral fill:transparent,stroke:#E06B4A,stroke-width:2px
-  classDef green fill:transparent,stroke:#4FB3A9,stroke-width:2px
-  class goal,plan,code,checks,review,rules coral
-  class ship green
-  style pad fill:none,stroke:none
-  linkStyle 0,1,2,3,4 stroke:#4FB3A9,stroke-width:2px
-  linkStyle 5,6 stroke:#E06B4A,stroke-width:2px,stroke-dasharray:4 3
-```
+<img src="software-factory.svg" width="100%" alt="A loop: people set the goal, AI plans and codes, automation tests, AI reviews, automation ships and traces, people decide">
 
 <p align="center">
   <a href="https://xkcd.com/1319/">
-    <img src="https://imgs.xkcd.com/comics/automation.png" alt="XKCD comic 1319: a chart of time spent on a task compared with time spent automating it, where the automation ends up taking longer than the task" width="400"></a>
+    <img src="https://imgs.xkcd.com/comics/automation.png" alt="XKCD comic 1319: automating a task ends up taking longer than the task itself" width="400"></a>
 </p>
 
 <div align="center">
@@ -125,16 +110,16 @@ My home lab has what a small business would expect from its IT department, all s
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/security.svg" width="40" height="48" alt=""><strong>Security</strong><br>Single sign-on, SIEM, and alerting</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/proxmox.svg" width="40" height="48" alt=""><strong>IT ops</strong><br>Monitoring, tickets, and backups</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/explainers/one-login-for-everything"><img align="left" src="https://jacobpevans.github.io/tiles/platform/security.svg" alt=""><strong>Security</strong></a><br>Single sign-on, SIEM, and alerting</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/observability/monitoring-agents"><img align="left" src="https://jacobpevans.github.io/tiles/platform/proxmox.svg" alt=""><strong>IT ops</strong></a><br>Monitoring, tickets, and backups</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cicd.svg" width="40" height="48" alt=""><strong>Delivery</strong><br>CI/CD runners and automated releases</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/llm.svg" width="40" height="48" alt=""><strong>AI</strong><br>LLM router, evals, and cost tracking</td>
+    <td><a href="https://docs.jacobpevans.com/infrastructure/cicd/overview"><img align="left" src="https://jacobpevans.github.io/tiles/platform/cicd.svg" alt=""><strong>Delivery</strong></a><br>CI/CD runners and automated releases</td>
+    <td><a href="https://docs.jacobpevans.com/ai-development/model-routing"><img align="left" src="https://jacobpevans.github.io/tiles/platform/llm.svg" alt=""><strong>AI</strong></a><br>LLM router, evals, and cost tracking</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/business.svg" width="40" height="48" alt=""><strong>Back office</strong><br>CRM, projects, and asset inventory</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/productivity.svg" width="40" height="48" alt=""><strong>Docs</strong><br>Dashboards and documentation</td>
+    <td><a href="https://docs.jacobpevans.com/autonomous-agents/task-management"><img align="left" src="https://jacobpevans.github.io/tiles/platform/business.svg" alt=""><strong>Back office</strong></a><br>CRM, projects, and asset inventory</td>
+    <td><a href="https://docs.jacobpevans.com/how-it-fits-together"><img align="left" src="https://jacobpevans.github.io/tiles/platform/productivity.svg" alt=""><strong>Docs</strong></a><br>Dashboards and documentation</td>
   </tr>
 </table>
 
@@ -144,16 +129,16 @@ It is where I prove a pattern under real use before I recommend it to a client.
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt=""><strong>AI tools</strong><br>Claude Code, Codex, Antigravity, MCP</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/proxmox.svg" width="40" height="48" alt=""><strong>Platforms</strong><br>Linux, Docker, Kubernetes, vLLM, MLX</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/ai-development/ai-orchestration-stack"><img align="left" src="https://jacobpevans.github.io/tiles/platform/agents.svg" alt=""><strong>AI tools</strong></a><br>Claude Code, Codex, Antigravity, MCP</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/about/homelab"><img align="left" src="https://jacobpevans.github.io/tiles/platform/proxmox.svg" alt=""><strong>Platforms</strong></a><br>Linux, Docker, Kubernetes, vLLM, MLX</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/siem.svg" width="40" height="48" alt=""><strong>Security data</strong><br>Splunk, Cribl, OpenTelemetry</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/opentofu.svg" width="40" height="48" alt=""><strong>Infra as code</strong><br>Nix, Terraform, Ansible, GitHub Actions</td>
+    <td><a href="https://docs.jacobpevans.com/observability/pipeline-flows"><img align="left" src="https://jacobpevans.github.io/tiles/platform/siem.svg" alt=""><strong>Security data</strong></a><br>Splunk, Cribl, OpenTelemetry</td>
+    <td><a href="https://docs.jacobpevans.com/infrastructure/configuration/overview"><img align="left" src="https://jacobpevans.github.io/tiles/platform/opentofu.svg" alt=""><strong>Infra as code</strong></a><br>Nix, Terraform, Ansible, GitHub Actions</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/cloud.svg" width="40" height="48" alt=""><strong>Cloud</strong><br>AWS, Azure, Google Cloud, Cloudflare</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/code.svg" width="40" height="48" alt=""><strong>Code</strong><br>Python, Bash, Go, TypeScript</td>
+    <td><a href="https://docs.jacobpevans.com/infrastructure/tofu-aws/aws-bootstrap"><img align="left" src="https://jacobpevans.github.io/tiles/platform/cloud.svg" alt=""><strong>Cloud</strong></a><br>AWS, Azure, Google Cloud, Cloudflare</td>
+    <td><a href="https://github.com/JacobPEvans?tab=repositories"><img align="left" src="https://jacobpevans.github.io/tiles/platform/code.svg" alt=""><strong>Code</strong></a><br>Python, Bash, Go, TypeScript</td>
   </tr>
 </table>
 
@@ -163,11 +148,11 @@ By day I design SIEM platforms and data pipelines for security teams. By night I
 
 <table>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/reef.svg" width="40" height="48" alt=""><strong>Reef keeping</strong><br>75 gallons, better SLOs than most prod</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/diving.svg" width="40" height="48" alt=""><strong>Scuba diving</strong><br>San Pedro, Belize is my happy place</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/about/reef"><img align="left" src="https://jacobpevans.github.io/tiles/people/reef.svg" alt=""><strong>Reef keeping</strong></a><br>75 gallons, better SLOs than most prod</td>
+    <td width="2000"><a href="https://docs.jacobpevans.com/about/jacob#adventures"><img align="left" src="https://jacobpevans.github.io/tiles/people/diving.svg" alt=""><strong>Scuba diving</strong></a><br>San Pedro, Belize is my happy place</td>
   </tr>
   <tr>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/snowboard.svg" width="40" height="48" alt=""><strong>Snow</strong><br>On a board in Michigan and Colorado</td>
-    <td width="2000"><img align="left" src="https://jacobpevans.github.io/tiles/hiking.svg" width="40" height="48" alt=""><strong>On foot</strong><br>Hiking and running</td>
+    <td><a href="https://docs.jacobpevans.com/about/jacob#adventures"><img align="left" src="https://jacobpevans.github.io/tiles/people/snowboard.svg" alt=""><strong>Snow</strong></a><br>On a board in Michigan and Colorado</td>
+    <td><a href="https://docs.jacobpevans.com/about/jacob#adventures"><img align="left" src="https://jacobpevans.github.io/tiles/people/hiking.svg" alt=""><strong>On foot</strong></a><br>Hiking and running</td>
   </tr>
 </table>
