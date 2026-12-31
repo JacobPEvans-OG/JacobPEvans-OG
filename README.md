@@ -97,7 +97,7 @@ flowchart LR
   goal(["Goal<br>human"]) --> plan(["Plan<br>AI"]) --> code(["Code<br>AI in a sandbox"])
   code --> checks{"Tests<br>gate"} --> review(["Review<br>second AI"]) --> ship(["Ship<br>automation"])
   ship -.-> rules(["Key decisions<br>human"]) -.-> goal
-  rules ~~~ pad["#8195;#8195;#8195;"]
+  rules ~~~~~ pad[" "]
 
   classDef coral fill:transparent,stroke:#E06B4A,stroke-width:2px
   classDef green fill:transparent,stroke:#4FB3A9,stroke-width:2px
