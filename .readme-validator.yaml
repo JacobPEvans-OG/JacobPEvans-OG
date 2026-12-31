@@ -1,6 +1,6 @@
 # README validator config for GitHub profile repo
 # This is a profile README, not a project README
 required_sections:
-  - About Me
+  - About me
 optional_sections:
-  - What I'm Building
+  - What I do
